@@ -1,4 +1,3 @@
-## 自分用のreact-next-typescriptの環境構築メモ
 参考記事：
 https://qiita.com/itachi/items/05fbe67c7168703a34e7
 
