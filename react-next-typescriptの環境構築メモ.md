@@ -1,5 +1,6 @@
 参考記事：
 https://qiita.com/itachi/items/05fbe67c7168703a34e7
+https://qiita.com/howdy39/items/6e2c75861bc5a14b2acf
 
 
 ### 1. Next.jsのプロジェクトの作成
@@ -85,4 +86,26 @@ npm i --dev @typescript-eslint/parser @typescript-eslint/eslint-plugin eslint-pl
     "react/react-in-jsx-scope": 0
   }
 }
+```
+
+### 4. ESLintの実行
+### 2-3. ESLintの実行
+package.jsonのscriptsに以下を追加。
+srcディレクトリ直下の.ts, .tsxファイルのみ適用する
+
+```
+"scripts": {
+  "lint": "eslint --ext .ts,.tsx src",
+  "lint:fix": "eslint --ext .ts,.tsx src --fix",
+}
+```
+
+以下のコマンドを実行
+```
+npm run lint
+```
+
+### 3. Prettierの設定
+```
+npm i --dev prettier eslint-config-prettier
 ```
