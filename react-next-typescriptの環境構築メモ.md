@@ -111,4 +111,12 @@ npm i --dev prettier eslint-config-prettier
 ```
 
 ### .prettierrc.jsonの作成
+```
+{
+  "tabWidth"; 2, // タブをスペースに変換する際のスペース文字数
+  "trailingComma"; "es5", // 配列やオブジェクトの末尾の要素もしくはプロパティ値にカンマを付加するか
+  "semi"; false, // ステートメントの末尾にセミコロンをつけるか
+  "singleQuote"; true // 文字列をシングルクォートで囲うか
+}
+```
 
