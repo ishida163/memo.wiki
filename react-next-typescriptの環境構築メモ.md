@@ -109,3 +109,6 @@ npm run lint
 ```
 npm i --dev prettier eslint-config-prettier
 ```
+
+### .prettierrc.jsonの作成
+
