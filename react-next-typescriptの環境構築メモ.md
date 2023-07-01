@@ -1,6 +1,6 @@
-参考記事：
-https://qiita.com/itachi/items/05fbe67c7168703a34e7
-https://qiita.com/howdy39/items/6e2c75861bc5a14b2acf
+参考記事：<br/>
+https://qiita.com/itachi/items/05fbe67c7168703a34e7<br/>
+https://qiita.com/howdy39/items/6e2c75861bc5a14b2acf<br/>
 
 
 ### 1. Next.jsのプロジェクトの作成
