@@ -29,7 +29,7 @@ npm i --dev @typescript-eslint/parser @typescript-eslint/eslint-plugin eslint-pl
 - eslint-plugin-react-hooks
   - ESLintのReactフック用のプラグイン
 
-### 2-2. .eslintrc.jsonの編集
+### 3. .eslintrc.jsonの編集
 ルートディレクトリの.eslintrc.jsonを以下のように編集。
 ```
 {
