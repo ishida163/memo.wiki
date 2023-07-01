@@ -128,3 +128,8 @@ package.jsonのscriptsに以下を追加。
   "format": "prettier --write --ignore-path .gitignore './**/*.{js,jsx,ts,tsx,json,css}'"
 }
 ```
+
+以下のコマンドを実行
+```
+npm run format
+```
