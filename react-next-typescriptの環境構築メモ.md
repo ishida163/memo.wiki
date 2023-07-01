@@ -15,6 +15,7 @@ npx create-next-app ./ --ts
 ```
 npm run dev
 ```
+### 3-3. Prettierの実行
 
 ### 2. ESLintの設定
 ```
@@ -120,3 +121,10 @@ npm i --dev prettier eslint-config-prettier
 }
 ```
 
+### 3-3. Prettierの実行
+package.jsonのscriptsに以下を追加。
+```
+"scripts": {
+  "format": "prettier --write --ignore-path .gitignore './**/*.{js,jsx,ts,tsx,json,css}'"
+}
+```
