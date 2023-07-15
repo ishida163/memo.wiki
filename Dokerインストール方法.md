@@ -46,4 +46,4 @@ server.start
 docker container run -p 8000:8000 --name webrick sample/webrick:latest
 ```
 
-4.http://localhost:8000/にアクセス
+4.[http://localhost:8000/](http://localhost:8000/)にアクセス
