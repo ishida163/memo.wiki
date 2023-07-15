@@ -40,3 +40,10 @@ server.start
 ```
  docker image build -t sample/webrick:latest .
 ```
+
+3.コンテナ実行
+```
+docker container run -p 8000:8000 --name webrick sample/webrick:latest
+```
+
+4.http://localhost:8000/にアクセス
