@@ -37,7 +37,7 @@ npm install eslint-plugin-prettier@latest --save-dev
 ```
 
 ### 3. .eslintrc.jsonの編集
-ルートディレクトリの.eslintrc.jsonを以下のように編集。
+ルートディレクトリの.eslintrc.jsonを以下のように編集。　※2024/4/14 バージョンアップによりこの手順は飛ばす※
 ```
 {
   // JavaScriptの実行環境を指定
