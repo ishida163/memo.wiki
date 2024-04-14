@@ -31,6 +31,11 @@ npm i --dev @typescript-eslint/parser @typescript-eslint/eslint-plugin eslint-pl
 - eslint-plugin-react-hooks
   - ESLintのReactフック用のプラグイン
 
+2024/4/14 eslint-plugin-prettierも必要
+```
+npm install eslint-plugin-prettier@latest --save-dev
+```
+
 ### 3. .eslintrc.jsonの編集
 ルートディレクトリの.eslintrc.jsonを以下のように編集。
 ```
