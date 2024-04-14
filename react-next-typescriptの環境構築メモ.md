@@ -9,7 +9,7 @@ https://qiita.com/howdy39/items/6e2c75861bc5a14b2acf<br/>
 ```
 npx create-next-app ./ --ts
 ```
-※ プロジェクト名を『npx create-next-app {プロジェクト名} --ts」でも可　
+※ プロジェクト名を『npx create-next-app {プロジェクト名} --ts」でも可　 プロジェクト名に大文字使えないので注意
 
 開発サーバーを立ち上げて、アプリを動かす
 ```
