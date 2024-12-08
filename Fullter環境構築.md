@@ -10,7 +10,7 @@ https://docs.flutter.dev/get-started/install
 
 ※【Todo】Use VS Code to installでも良いかも。後日試す
 
-###　fultterのpathにしたいところで、zip展開する
+### fultterのpathにしたいところで、zip展開する
 今回はユーザー直下ディレクトリに展開
 
 <img width="746" alt="スクリーンショット 2024-12-08 16 00 42" src="https://github.com/user-attachments/assets/fba1a1ef-d1a9-43e7-b72f-fb9c89f17ea9">
