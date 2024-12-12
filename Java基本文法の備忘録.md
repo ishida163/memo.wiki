@@ -114,7 +114,7 @@ public class Main {
         users.add("rokumura");
         users.add("midorikawa");
         
-        // 拡張for文 (型 変数 : コレクション変数){
+        // 拡張for文 (型 引数 : コレクション変数){
         for (String user : users) {
             System.out.println(user);
         }
