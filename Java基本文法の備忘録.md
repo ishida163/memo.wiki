@@ -88,10 +88,13 @@ public class Main {
         users.add("rokumura");
         users.add("midorikawa");
 
+        //書き方その1
         users.forEach((String user) -> {
             System.out.println(user);
         });
-        
+
+        //書き方その2
+        users.forEach(user -> System.out.println(user));        
     }
 }
 ```
