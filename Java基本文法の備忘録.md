@@ -24,6 +24,7 @@ https://paiza.jp/works/java/new-primer/java-new-primer-9
 
 ```java
 import java.util.ArrayList;
+import java.util.Collections;
 
 public class Main {
     public static void main(String... args) {
@@ -43,8 +44,13 @@ public class Main {
 
         System.out.println(members.contains("rokumura")); //「.contains」値がリストに存在するか　出力:true
 
-        members.remove(0);// 削除「.remove」で削除すると要素数減り、先頭詰めになる
-
+        members.remove(0); //要素削除「.remove」で削除すると要素数減り、先頭詰めになる
+        members.clear(); //全要素削除
+　　　　　
+　　　　　Collections.sort(members);  //昇順で並べ替える場合
+　　　　　Collections.sort(members, Collections.reverseOrder()); //降順で並べ替える場合
+　　　　　Collections.sort(members, Collections.reverseOrder());
+　　　　　// import java.util.Collections; を書き忘れないように注意;
 
     }
 }
