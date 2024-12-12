@@ -49,8 +49,10 @@ public class Main {
 　　　　　
 　　　　　Collections.sort(members);  //昇順で並べ替える場合
 　　　　　Collections.sort(members, Collections.reverseOrder()); //降順で並べ替える場合
-　　　　　Collections.sort(members, Collections.reverseOrder());
 　　　　　// import java.util.Collections; を書き忘れないように注意;
+
+        ArrayList<String> members_copy = new ArrayList<>(members); //リストのコピー
+        members.add("nara");　//コピー先リストに要素追加、コピー元には影響なし
 
     }
 }
