@@ -102,7 +102,7 @@ public class Main {
 ```
 
 ### 新・Java入門編11: 拡張for文を学習しよう
-https://paiza.jp/works/java/new-primer/java-new-primer-11/87000
+https://paiza.jp/works/java/new-primer/java-new-primer-11
 
 ```java
 import java.util.ArrayList;
