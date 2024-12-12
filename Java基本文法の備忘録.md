@@ -89,9 +89,11 @@ public class Main {
         users.add("midorikawa");
 
         //書き方その1
-        users.forEach((String user) -> {
-            System.out.println(user);
-        });
+        users.forEach(user -> {
+            String userUpper = user.toUpperCase(); //大文字に変換
+            System.out.println(userUpper);
+            }
+        );
 
         //書き方その2
         users.forEach(user -> System.out.println(user));        
