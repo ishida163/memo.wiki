@@ -26,14 +26,14 @@ https://paiza.jp/works/java/new-primer/java-new-primer-9
 import java.util.ArrayList;
 
 public class Main {
-import java.util.ArrayList;
-
-public class Main {
     public static void main(String... args) {
-        ArrayList<String> members = new ArrayList<>(); //右側の<>内のジェネリクス(型)は省略可能
+        ArrayList<String> members = new ArrayList<>();　//右辺の<>内のジェネリクスは追加可
         members.add("kirishima");
+        members.add("midorikawa");
+        members.add(0,"rokumura"); //順番指定して追加　結果:[rokumura,kirishima,midorikawa]
+        members.set(2,"sato"); //要素を指定して書き換え 結果:[kirishima, midorikawa, nara]
+
         System.out.println(members);
     }
-}
 }
 ```
