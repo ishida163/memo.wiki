@@ -58,3 +58,32 @@ public class Main {
 }
 ```
 
+新・Java入門編10: forEachメソッドを学習しよう
+https://paiza.jp/works/java/new-primer/java-new-primer-10
+
+【forEach基本形】
+```
+コレクション変数.forEach((データ型 引数)) -> {
+ System.out.println(引数);
+});
+```
+
+```java
+import java.util.ArrayList;
+
+public class Main {
+    public static void main(String... args) {
+        ArrayList<String> users = new ArrayList<>();
+
+        users.add("kirishima");
+        users.add("rokumura");
+        users.add("midorikawa");
+
+        users.forEach((String user) -> {
+            System.out.println(user);
+        });
+        
+    }
+}
+```
+
