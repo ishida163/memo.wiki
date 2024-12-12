@@ -30,14 +30,21 @@ public class Main {
         ArrayList<String> members = new ArrayList<>();　//右辺の<>内のジェネリクスは追加可
         members.add("kirishima");
         members.add("midorikawa");
+
         members.add(0,"rokumura"); //順番指定して追加　出力結果:[rokumura,kirishima,midorikawa]
         members.set(2,"sato"); //要素を指定して書き換え 出力結果:[kirishima, midorikawa, nara]
+
         System.out.println(members.get(1)); //要素を取得 出力結果：midorikawa
         System.out.println(members);　//出力結果:[kirishima, midorikawa, rokumura]
         System.out.println(members.size()); //リストの要素数 出力結果:3
 
 　　　　 System.out.println(members.indexOf("rokumura")); //値が合致するインデックス番号を返す,　出力結果:2
-　　　　// 「.indexOf」は存在しない場合は-1を返す、値が重複する場合は、先に一致値した方のインデックス番号が変える
+　　　 　//「.indexOf」は存在しない場合は-1を返す、値が重複する場合は、先に一致値した方のインデックス番号が変える
+
+        System.out.println(members.contains("rokumura")); //「.contains」値がリストに存在するか　出力:true
+
+        members.remove(0);// 削除「.remove」で削除すると要素数減り、先頭詰めになる
+
 
     }
 }
