@@ -30,10 +30,11 @@ public class Main {
         ArrayList<String> members = new ArrayList<>();　//右辺の<>内のジェネリクスは追加可
         members.add("kirishima");
         members.add("midorikawa");
-        members.add(0,"rokumura"); //順番指定して追加　結果:[rokumura,kirishima,midorikawa]
-        members.set(2,"sato"); //要素を指定して書き換え 結果:[kirishima, midorikawa, nara]
-
-        System.out.println(members);
+        members.add(0,"rokumura"); //順番指定して追加　出力結果:[rokumura,kirishima,midorikawa]
+        members.set(2,"sato"); //要素を指定して書き換え 出力結果:[kirishima, midorikawa, nara]
+        System.out.println(members.get(1)); //要素を取得 出力結果：midorikawa
+        System.out.println(members);　//要素を取得 出力結果:[kirishima, midorikawa, rokumura]
     }
 }
 ```
+
