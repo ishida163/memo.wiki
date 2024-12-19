@@ -141,8 +141,8 @@ public class Main {
         }
     }
 ```
-文字列はequalsで比較 x.equals("aaa")
-|| または　　&&　アンド
+文字列は`equals`で比較`x.equals("aaa")`
+`||`または...`&&`アンド
 
 
 
