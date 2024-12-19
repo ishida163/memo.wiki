@@ -141,7 +141,7 @@ public class Main {
         }
     }
 ```
-
+文字列はequalsで比較 x.equals("aaa")
 
 
 
