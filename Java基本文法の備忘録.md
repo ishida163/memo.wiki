@@ -126,7 +126,14 @@ public class Main {
 ### 新・Java入門編12: 条件分岐を理解しよう
 https://paiza.jp/works/java/new-primer/java-new-primer-12
 
-
+eles文
+```java
+        if (i == 0) {
+            System.out.println("iは0です");
+        } else {
+            System.out.println("iは0ではありません");
+        }
+```
 
 
 
