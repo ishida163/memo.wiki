@@ -145,5 +145,12 @@ public class Main {
 `||`または...`&&`アンド
 
 
+### 新・Java入門編13: for文を学習しよう
+https://paiza.jp/works/java/new-primer/java-new-primer-13
 
+```
+        for (Integer i = 0; i < 11; i++) {
+            System.out.println(i);
+        }
+```
 
