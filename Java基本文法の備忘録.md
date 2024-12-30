@@ -154,3 +154,11 @@ https://paiza.jp/works/java/new-primer/java-new-primer-13
         }
 ```
 
+```
+        ArrayList<String> users = new ArrayList<>();
+        users.add("kirishima");
+        users.add("rokumura");
+        users.add("midorikawa");
+
+        users.forEach(user -> System.out.println(user));
+```
