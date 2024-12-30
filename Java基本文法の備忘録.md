@@ -148,13 +148,13 @@ public class Main {
 ### 新・Java入門編13: for文を学習しよう
 https://paiza.jp/works/java/new-primer/java-new-primer-13
 
-```
+```java
         for (Integer i = 0; i < 11; i++) {
             System.out.println(i);
         }
 ```
 
-```
+```java
         ArrayList<String> users = new ArrayList<>();
         users.add("kirishima");
         users.add("rokumura");
